@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Plus Jakarta Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    user-select: none;
+    -webkit-user-select: none;
+    overflow: hidden;
+  }
+}
+
+/* iOS Jiggle Animation */
+@keyframes jiggle {
+  0% { transform: rotate(-1.2deg) translateY(-0.5px); }
+  50% { transform: rotate(1.4deg) translateY(0.5px); }
+  100% { transform: rotate(-1.2deg) translateY(-0.5px); }
+}
+
+@keyframes jiggle-alt {
+  0% { transform: rotate(1.2deg) translateY(0.5px); }
+  50% { transform: rotate(-1.4deg) translateY(-0.5px); }
+  100% { transform: rotate(1.2deg) translateY(0.5px); }
+}
+
+.animate-jiggle {
+  animation: jiggle 0.28s ease-in-out infinite;
+}
+
+.animate-jiggle-alt {
+  animation: jiggle-alt 0.31s ease-in-out infinite;
+}
+
+/* Hide scrollbars */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* iOS App icon continuous squircle corner */
+.ios-squircle {
+  border-radius: 22.5%;
+}
+
+.ios-squircle-sm {
+  border-radius: 20%;
+}
+

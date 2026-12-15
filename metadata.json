@@ -1,0 +1,6 @@
+{
+  "name": "iOS Phone Simulator",
+  "description": "Interactive iOS phone homescreen simulator with Dynamic Island, apps, widgets, Control Center, and lockscreen.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
